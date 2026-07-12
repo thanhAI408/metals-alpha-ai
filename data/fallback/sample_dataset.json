@@ -1,0 +1,5444 @@
+{
+  "prices": [
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 188.0,
+      "high": 189.128,
+      "low": 186.872,
+      "close": 188.0,
+      "adj_close": 188.0,
+      "volume": 4100000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 188.0,
+      "high": 189.8597,
+      "low": 186.872,
+      "close": 188.7273,
+      "adj_close": 188.7273,
+      "volume": 4115000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 188.7273,
+      "high": 190.5635,
+      "low": 187.595,
+      "close": 189.427,
+      "adj_close": 189.427,
+      "volume": 4130000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 189.427,
+      "high": 191.2134,
+      "low": 188.2904,
+      "close": 190.0729,
+      "adj_close": 190.0729,
+      "volume": 4145000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 190.0729,
+      "high": 191.7865,
+      "low": 188.9325,
+      "close": 190.6426,
+      "adj_close": 190.6426,
+      "volume": 4160000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 190.6426,
+      "high": 192.2649,
+      "low": 189.4988,
+      "close": 191.1182,
+      "adj_close": 191.1182,
+      "volume": 4175000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.1182,
+      "high": 192.6364,
+      "low": 189.9715,
+      "close": 191.4875,
+      "adj_close": 191.4875,
+      "volume": 4190000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.4875,
+      "high": 192.8956,
+      "low": 190.3386,
+      "close": 191.7452,
+      "adj_close": 191.7452,
+      "volume": 4205000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.7452,
+      "high": 193.0441,
+      "low": 190.5947,
+      "close": 191.8927,
+      "adj_close": 191.8927,
+      "volume": 4220000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.8927,
+      "high": 193.0902,
+      "low": 190.7414,
+      "close": 191.9385,
+      "adj_close": 191.9385,
+      "volume": 4235000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.9385,
+      "high": 193.0902,
+      "low": 190.7459,
+      "close": 191.8972,
+      "adj_close": 191.8972,
+      "volume": 4250000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.8972,
+      "high": 193.0486,
+      "low": 190.6383,
+      "close": 191.789,
+      "adj_close": 191.789,
+      "volume": 4265000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.789,
+      "high": 192.9397,
+      "low": 190.4882,
+      "close": 191.638,
+      "adj_close": 191.638,
+      "volume": 4280000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.638,
+      "high": 192.7878,
+      "low": 190.3224,
+      "close": 191.4712,
+      "adj_close": 191.4712,
+      "volume": 4295000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.4712,
+      "high": 192.6201,
+      "low": 190.1687,
+      "close": 191.3166,
+      "adj_close": 191.3166,
+      "volume": 4310000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.3166,
+      "high": 192.4645,
+      "low": 190.054,
+      "close": 191.2012,
+      "adj_close": 191.2012,
+      "volume": 4325000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.2012,
+      "high": 192.3484,
+      "low": 190.0029,
+      "close": 191.1498,
+      "adj_close": 191.1498,
+      "volume": 4340000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.1498,
+      "high": 192.3301,
+      "low": 190.0029,
+      "close": 191.183,
+      "adj_close": 191.183,
+      "volume": 4355000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.183,
+      "high": 195.7238,
+      "low": 190.0359,
+      "close": 194.5564,
+      "adj_close": 194.5564,
+      "volume": 4370000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 194.5564,
+      "high": 195.7238,
+      "low": 190.4099,
+      "close": 191.5593,
+      "adj_close": 191.5593,
+      "volume": 4385000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.5593,
+      "high": 193.0654,
+      "low": 190.4099,
+      "close": 191.9139,
+      "adj_close": 191.9139,
+      "volume": 4400000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 191.9139,
+      "high": 193.5302,
+      "low": 190.7625,
+      "close": 192.3759,
+      "adj_close": 192.3759,
+      "volume": 4415000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 192.3759,
+      "high": 194.0916,
+      "low": 191.2217,
+      "close": 192.934,
+      "adj_close": 192.934,
+      "volume": 4430000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 192.934,
+      "high": 194.7325,
+      "low": 191.7764,
+      "close": 193.5711,
+      "adj_close": 193.5711,
+      "volume": 4445000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 193.5711,
+      "high": 195.4306,
+      "low": 192.4097,
+      "close": 194.2651,
+      "adj_close": 194.2651,
+      "volume": 4460000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 194.2651,
+      "high": 196.1602,
+      "low": 193.0995,
+      "close": 194.9903,
+      "adj_close": 194.9903,
+      "volume": 4475000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 194.9903,
+      "high": 196.8935,
+      "low": 193.8203,
+      "close": 195.7192,
+      "adj_close": 195.7192,
+      "volume": 4490000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 195.7192,
+      "high": 197.6026,
+      "low": 194.5449,
+      "close": 196.4241,
+      "adj_close": 196.4241,
+      "volume": 4505000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 196.4241,
+      "high": 197.6026,
+      "low": 193.2123,
+      "close": 194.3786,
+      "adj_close": 194.3786,
+      "volume": 4520000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 194.3786,
+      "high": 198.8455,
+      "low": 193.2123,
+      "close": 197.6595,
+      "adj_close": 197.6595,
+      "volume": 4535000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 197.6595,
+      "high": 199.3373,
+      "low": 196.4736,
+      "close": 198.1484,
+      "adj_close": 198.1484,
+      "volume": 4550000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.1484,
+      "high": 199.7235,
+      "low": 196.9595,
+      "close": 198.5323,
+      "adj_close": 198.5323,
+      "volume": 4565000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.5323,
+      "high": 199.9977,
+      "low": 197.3411,
+      "close": 198.8048,
+      "adj_close": 198.8048,
+      "volume": 4580000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.8048,
+      "high": 200.1605,
+      "low": 197.612,
+      "close": 198.9667,
+      "adj_close": 198.9667,
+      "volume": 4595000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.9667,
+      "high": 200.2194,
+      "low": 197.7729,
+      "close": 199.0253,
+      "adj_close": 199.0253,
+      "volume": 4610000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 199.0253,
+      "high": 200.2194,
+      "low": 197.8005,
+      "close": 198.9945,
+      "adj_close": 198.9945,
+      "volume": 4625000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.9945,
+      "high": 200.1885,
+      "low": 197.7005,
+      "close": 198.8938,
+      "adj_close": 198.8938,
+      "volume": 4640000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.8938,
+      "high": 200.0872,
+      "low": 197.5545,
+      "close": 198.747,
+      "adj_close": 198.747,
+      "volume": 4655000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.747,
+      "high": 199.9395,
+      "low": 197.3892,
+      "close": 198.5807,
+      "adj_close": 198.5807,
+      "volume": 4670000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.5807,
+      "high": 199.7722,
+      "low": 197.2323,
+      "close": 198.4229,
+      "adj_close": 198.4229,
+      "volume": 4685000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.4229,
+      "high": 199.6134,
+      "low": 197.111,
+      "close": 198.3008,
+      "adj_close": 198.3008,
+      "volume": 4700000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.3008,
+      "high": 199.4906,
+      "low": 197.0501,
+      "close": 198.2395,
+      "adj_close": 198.2395,
+      "volume": 4715000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.2395,
+      "high": 202.7096,
+      "low": 197.0501,
+      "close": 201.5005,
+      "adj_close": 201.5005,
+      "volume": 4730000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 201.5005,
+      "high": 202.7096,
+      "low": 197.1897,
+      "close": 198.38,
+      "adj_close": 198.38,
+      "volume": 4745000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.38,
+      "high": 199.7997,
+      "low": 197.1897,
+      "close": 198.608,
+      "adj_close": 198.608,
+      "volume": 4760000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.608,
+      "high": 200.1416,
+      "low": 197.4164,
+      "close": 198.9479,
+      "adj_close": 198.9479,
+      "volume": 4775000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 198.9479,
+      "high": 200.5926,
+      "low": 197.7543,
+      "close": 199.3962,
+      "adj_close": 199.3962,
+      "volume": 4790000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 199.3962,
+      "high": 201.1421,
+      "low": 198.1998,
+      "close": 199.9424,
+      "adj_close": 199.9424,
+      "volume": 4805000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 199.9424,
+      "high": 201.7736,
+      "low": 198.7427,
+      "close": 200.5702,
+      "adj_close": 200.5702,
+      "volume": 4820000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 200.5702,
+      "high": 202.4655,
+      "low": 199.3667,
+      "close": 201.258,
+      "adj_close": 201.258,
+      "volume": 4835000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 201.258,
+      "high": 203.1925,
+      "low": 200.0504,
+      "close": 201.9806,
+      "adj_close": 201.9806,
+      "volume": 4850000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 201.9806,
+      "high": 203.9269,
+      "low": 200.7687,
+      "close": 202.7107,
+      "adj_close": 202.7107,
+      "volume": 4865000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 202.7107,
+      "high": 204.6408,
+      "low": 201.4944,
+      "close": 203.4203,
+      "adj_close": 203.4203,
+      "volume": 4880000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 203.4203,
+      "high": 205.3074,
+      "low": 202.1998,
+      "close": 204.0829,
+      "adj_close": 204.0829,
+      "volume": 4895000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 204.0829,
+      "high": 205.9029,
+      "low": 202.8584,
+      "close": 204.6748,
+      "adj_close": 204.6748,
+      "volume": 4910000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 204.6748,
+      "high": 205.9029,
+      "low": 201.2619,
+      "close": 202.4768,
+      "adj_close": 202.4768,
+      "volume": 4925000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 202.4768,
+      "high": 206.8085,
+      "low": 201.2619,
+      "close": 205.5751,
+      "adj_close": 205.5751,
+      "volume": 4940000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.5751,
+      "high": 207.0977,
+      "low": 204.3416,
+      "close": 205.8626,
+      "adj_close": 205.8626,
+      "volume": 4955000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.8626,
+      "high": 207.275,
+      "low": 204.6274,
+      "close": 206.0388,
+      "adj_close": 206.0388,
+      "volume": 4970000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 206.0388,
+      "high": 207.3471,
+      "low": 204.8026,
+      "close": 206.1104,
+      "adj_close": 206.1104,
+      "volume": 4985000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 206.1104,
+      "high": 207.3471,
+      "low": 204.854,
+      "close": 206.0905,
+      "adj_close": 206.0905,
+      "volume": 5000000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 206.0905,
+      "high": 207.3271,
+      "low": 204.7618,
+      "close": 205.9978,
+      "adj_close": 205.9978,
+      "volume": 5015000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.9978,
+      "high": 207.2338,
+      "low": 204.6205,
+      "close": 205.8556,
+      "adj_close": 205.8556,
+      "volume": 5030000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.8556,
+      "high": 207.0908,
+      "low": 204.4562,
+      "close": 205.6904,
+      "adj_close": 205.6904,
+      "volume": 5045000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.6904,
+      "high": 206.9245,
+      "low": 204.2966,
+      "close": 205.5298,
+      "adj_close": 205.5298,
+      "volume": 5060000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.5298,
+      "high": 206.763,
+      "low": 204.169,
+      "close": 205.4014,
+      "adj_close": 205.4014,
+      "volume": 5075000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.4014,
+      "high": 209.8222,
+      "low": 204.169,
+      "close": 208.5708,
+      "adj_close": 208.5708,
+      "volume": 5090000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 208.5708,
+      "high": 209.8222,
+      "low": 204.1078,
+      "close": 205.3398,
+      "adj_close": 205.3398,
+      "volume": 5105000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.3398,
+      "high": 206.6782,
+      "low": 204.1078,
+      "close": 205.4455,
+      "adj_close": 205.4455,
+      "volume": 5120000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.4455,
+      "high": 206.8927,
+      "low": 204.2128,
+      "close": 205.6587,
+      "adj_close": 205.6587,
+      "volume": 5135000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.6587,
+      "high": 207.2198,
+      "low": 204.4248,
+      "close": 205.9839,
+      "adj_close": 205.9839,
+      "volume": 5150000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 205.9839,
+      "high": 207.6567,
+      "low": 204.748,
+      "close": 206.4182,
+      "adj_close": 206.4182,
+      "volume": 5165000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 206.4182,
+      "high": 208.1939,
+      "low": 205.1797,
+      "close": 206.9522,
+      "adj_close": 206.9522,
+      "volume": 5180000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 206.9522,
+      "high": 208.8157,
+      "low": 205.7105,
+      "close": 207.5703,
+      "adj_close": 207.5703,
+      "volume": 5195000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 207.5703,
+      "high": 209.501,
+      "low": 206.3249,
+      "close": 208.2515,
+      "adj_close": 208.2515,
+      "volume": 5210000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 208.2515,
+      "high": 210.2249,
+      "low": 207.002,
+      "close": 208.9711,
+      "adj_close": 208.9711,
+      "volume": 5225000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 208.9711,
+      "high": 210.96,
+      "low": 207.7173,
+      "close": 209.7018,
+      "adj_close": 209.7018,
+      "volume": 5240000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 209.7018,
+      "high": 211.6782,
+      "low": 208.4436,
+      "close": 210.4157,
+      "adj_close": 210.4157,
+      "volume": 5255000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 210.4157,
+      "high": 211.6782,
+      "low": 207.1357,
+      "close": 208.386,
+      "adj_close": 208.386,
+      "volume": 5270000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 208.386,
+      "high": 212.9586,
+      "low": 207.1357,
+      "close": 211.6885,
+      "adj_close": 211.6885,
+      "volume": 5285000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 211.6885,
+      "high": 213.4765,
+      "low": 210.4184,
+      "close": 212.2033,
+      "adj_close": 212.2033,
+      "volume": 5300000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 212.2033,
+      "high": 213.8916,
+      "low": 210.9301,
+      "close": 212.6159,
+      "adj_close": 212.6159,
+      "volume": 5315000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 212.6159,
+      "high": 214.1958,
+      "low": 211.3402,
+      "close": 212.9183,
+      "adj_close": 212.9183,
+      "volume": 5330000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 212.9183,
+      "high": 214.3877,
+      "low": 211.6408,
+      "close": 213.1091,
+      "adj_close": 213.1091,
+      "volume": 5345000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 213.1091,
+      "high": 214.4731,
+      "low": 211.8304,
+      "close": 213.194,
+      "adj_close": 213.194,
+      "volume": 5360000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 213.194,
+      "high": 214.4731,
+      "low": 211.9061,
+      "close": 213.1852,
+      "adj_close": 213.1852,
+      "volume": 5375000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 213.1852,
+      "high": 214.4644,
+      "low": 211.8223,
+      "close": 213.101,
+      "adj_close": 213.101,
+      "volume": 5390000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 213.101,
+      "high": 214.3796,
+      "low": 211.6861,
+      "close": 212.9639,
+      "adj_close": 212.9639,
+      "volume": 5405000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 212.9639,
+      "high": 214.2417,
+      "low": 211.5233,
+      "close": 212.8001,
+      "adj_close": 212.8001,
+      "volume": 5420000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "symbol": "GLD",
+      "open": 212.8001,
+      "high": 214.0769,
+      "low": 211.3614,
+      "close": 212.6373,
+      "adj_close": 212.6373,
+      "volume": 5435000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2050.0,
+      "high": 2062.3,
+      "low": 2037.7,
+      "close": 2050.0,
+      "adj_close": 2050.0,
+      "volume": 4000000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2050.0,
+      "high": 2069.6672,
+      "low": 2037.7,
+      "close": 2057.3233,
+      "adj_close": 2057.3233,
+      "volume": 4015000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2057.3233,
+      "high": 2076.7559,
+      "low": 2044.9793,
+      "close": 2064.3697,
+      "adj_close": 2064.3697,
+      "volume": 4030000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2064.3697,
+      "high": 2083.3048,
+      "low": 2051.9834,
+      "close": 2070.8795,
+      "adj_close": 2070.8795,
+      "volume": 4045000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2070.8795,
+      "high": 2089.0862,
+      "low": 2058.4542,
+      "close": 2076.6265,
+      "adj_close": 2076.6265,
+      "volume": 4060000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2076.6265,
+      "high": 2093.9203,
+      "low": 2064.1667,
+      "close": 2081.4317,
+      "adj_close": 2081.4317,
+      "volume": 4075000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2081.4317,
+      "high": 2097.686,
+      "low": 2068.9431,
+      "close": 2085.1749,
+      "adj_close": 2085.1749,
+      "volume": 4090000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2085.1749,
+      "high": 2100.3286,
+      "low": 2072.6639,
+      "close": 2087.8017,
+      "adj_close": 2087.8017,
+      "volume": 4105000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2087.8017,
+      "high": 2101.8633,
+      "low": 2075.2749,
+      "close": 2089.3274,
+      "adj_close": 2089.3274,
+      "volume": 4120000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2089.3274,
+      "high": 2102.3743,
+      "low": 2076.7914,
+      "close": 2089.8353,
+      "adj_close": 2089.8353,
+      "volume": 4135000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2089.8353,
+      "high": 2102.3743,
+      "low": 2076.9357,
+      "close": 2089.4725,
+      "adj_close": 2089.4725,
+      "volume": 4150000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2089.4725,
+      "high": 2102.0093,
+      "low": 2075.9093,
+      "close": 2088.4399,
+      "adj_close": 2088.4399,
+      "volume": 4165000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2088.4399,
+      "high": 2100.9705,
+      "low": 2074.4583,
+      "close": 2086.9802,
+      "adj_close": 2086.9802,
+      "volume": 4180000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2086.9802,
+      "high": 2099.502,
+      "low": 2072.8503,
+      "close": 2085.3625,
+      "adj_close": 2085.3625,
+      "volume": 4195000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2085.3625,
+      "high": 2097.8747,
+      "low": 2071.3627,
+      "close": 2083.8659,
+      "adj_close": 2083.8659,
+      "volume": 4210000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2083.8659,
+      "high": 2096.3691,
+      "low": 2070.2653,
+      "close": 2082.7619,
+      "adj_close": 2082.7619,
+      "volume": 4225000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2082.7619,
+      "high": 2095.2585,
+      "low": 2069.8038,
+      "close": 2082.2976,
+      "adj_close": 2082.2976,
+      "volume": 4240000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2082.2976,
+      "high": 2095.1763,
+      "low": 2069.8038,
+      "close": 2082.6802,
+      "adj_close": 2082.6802,
+      "volume": 4255000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2082.6802,
+      "high": 2129.1632,
+      "low": 2070.1841,
+      "close": 2116.4645,
+      "adj_close": 2116.4645,
+      "volume": 4270000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2116.4645,
+      "high": 2129.1632,
+      "low": 2074.0235,
+      "close": 2086.5427,
+      "adj_close": 2086.5427,
+      "volume": 4285000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2086.5427,
+      "high": 2102.6802,
+      "low": 2074.0235,
+      "close": 2090.1394,
+      "adj_close": 2090.1394,
+      "volume": 4300000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2090.1394,
+      "high": 2107.378,
+      "low": 2077.5985,
+      "close": 2094.8092,
+      "adj_close": 2094.8092,
+      "volume": 4315000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2094.8092,
+      "high": 2113.0429,
+      "low": 2082.2403,
+      "close": 2100.4403,
+      "adj_close": 2100.4403,
+      "volume": 4330000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2100.4403,
+      "high": 2119.5021,
+      "low": 2087.8376,
+      "close": 2106.861,
+      "adj_close": 2106.861,
+      "volume": 4345000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2106.861,
+      "high": 2126.5336,
+      "low": 2094.2198,
+      "close": 2113.8505,
+      "adj_close": 2113.8505,
+      "volume": 4360000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2113.8505,
+      "high": 2133.8797,
+      "low": 2101.1674,
+      "close": 2121.1528,
+      "adj_close": 2121.1528,
+      "volume": 4375000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2121.1528,
+      "high": 2141.2631,
+      "low": 2108.4259,
+      "close": 2128.4922,
+      "adj_close": 2128.4922,
+      "volume": 4390000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2128.4922,
+      "high": 2148.4043,
+      "low": 2115.7212,
+      "close": 2135.5908,
+      "adj_close": 2135.5908,
+      "volume": 4405000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2135.5908,
+      "high": 2148.4043,
+      "low": 2102.4946,
+      "close": 2115.1858,
+      "adj_close": 2115.1858,
+      "volume": 4420000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2115.1858,
+      "high": 2160.9337,
+      "low": 2102.4946,
+      "close": 2148.0455,
+      "adj_close": 2148.0455,
+      "volume": 4435000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2148.0455,
+      "high": 2165.9019,
+      "low": 2135.1572,
+      "close": 2152.984,
+      "adj_close": 2152.984,
+      "volume": 4450000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2152.984,
+      "high": 2169.814,
+      "low": 2140.0661,
+      "close": 2156.8728,
+      "adj_close": 2156.8728,
+      "volume": 4465000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2156.8728,
+      "high": 2172.6063,
+      "low": 2143.9315,
+      "close": 2159.6484,
+      "adj_close": 2159.6484,
+      "volume": 4480000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2159.6484,
+      "high": 2174.2848,
+      "low": 2146.6906,
+      "close": 2161.3169,
+      "adj_close": 2161.3169,
+      "volume": 4495000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2161.3169,
+      "high": 2174.9245,
+      "low": 2148.349,
+      "close": 2161.9528,
+      "adj_close": 2161.9528,
+      "volume": 4510000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2161.9528,
+      "high": 2174.9245,
+      "low": 2148.7249,
+      "close": 2161.695,
+      "adj_close": 2161.695,
+      "volume": 4525000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2161.695,
+      "high": 2174.6652,
+      "low": 2147.7737,
+      "close": 2160.7381,
+      "adj_close": 2160.7381,
+      "volume": 4540000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2160.7381,
+      "high": 2173.7026,
+      "low": 2146.3641,
+      "close": 2159.32,
+      "adj_close": 2159.32,
+      "volume": 4555000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2159.32,
+      "high": 2172.2759,
+      "low": 2144.761,
+      "close": 2157.7073,
+      "adj_close": 2157.7073,
+      "volume": 4570000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2157.7073,
+      "high": 2170.6535,
+      "low": 2143.2416,
+      "close": 2156.1787,
+      "adj_close": 2156.1787,
+      "volume": 4585000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2156.1787,
+      "high": 2169.1157,
+      "low": 2142.0776,
+      "close": 2155.0076,
+      "adj_close": 2155.0076,
+      "volume": 4600000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2155.0076,
+      "high": 2167.9377,
+      "low": 2141.5188,
+      "close": 2154.4454,
+      "adj_close": 2154.4454,
+      "volume": 4615000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2154.4454,
+      "high": 2200.2281,
+      "low": 2141.5188,
+      "close": 2187.1055,
+      "adj_close": 2187.1055,
+      "volume": 4630000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2187.1055,
+      "high": 2200.2281,
+      "low": 2143.0143,
+      "close": 2155.95,
+      "adj_close": 2155.95,
+      "volume": 4645000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2155.95,
+      "high": 2171.2299,
+      "low": 2143.0143,
+      "close": 2158.2802,
+      "adj_close": 2158.2802,
+      "volume": 4660000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2158.2802,
+      "high": 2174.6998,
+      "low": 2145.3305,
+      "close": 2161.7295,
+      "adj_close": 2161.7295,
+      "volume": 4675000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2161.7295,
+      "high": 2179.2594,
+      "low": 2148.7591,
+      "close": 2166.2619,
+      "adj_close": 2166.2619,
+      "volume": 4690000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2166.2619,
+      "high": 2184.8047,
+      "low": 2153.2643,
+      "close": 2171.774,
+      "adj_close": 2171.774,
+      "volume": 4705000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2171.774,
+      "high": 2191.1703,
+      "low": 2158.7434,
+      "close": 2178.1017,
+      "adj_close": 2178.1017,
+      "volume": 4720000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2178.1017,
+      "high": 2198.14,
+      "low": 2165.0331,
+      "close": 2185.0299,
+      "adj_close": 2185.0299,
+      "volume": 4735000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2185.0299,
+      "high": 2205.46,
+      "low": 2171.9197,
+      "close": 2192.3062,
+      "adj_close": 2192.3062,
+      "volume": 4750000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2192.3062,
+      "high": 2212.8547,
+      "low": 2179.1524,
+      "close": 2199.6568,
+      "adj_close": 2199.6568,
+      "volume": 4765000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2199.6568,
+      "high": 2220.0438,
+      "low": 2186.4588,
+      "close": 2206.803,
+      "adj_close": 2206.803,
+      "volume": 4780000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2206.803,
+      "high": 2226.7599,
+      "low": 2193.5622,
+      "close": 2213.479,
+      "adj_close": 2213.479,
+      "volume": 4795000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2213.479,
+      "high": 2232.7648,
+      "low": 2200.1981,
+      "close": 2219.4481,
+      "adj_close": 2219.4481,
+      "volume": 4810000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2219.4481,
+      "high": 2232.7648,
+      "low": 2184.3326,
+      "close": 2197.5177,
+      "adj_close": 2197.5177,
+      "volume": 4825000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2197.5177,
+      "high": 2241.9222,
+      "low": 2184.3326,
+      "close": 2228.5509,
+      "adj_close": 2228.5509,
+      "volume": 4840000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2228.5509,
+      "high": 2244.8644,
+      "low": 2215.1796,
+      "close": 2231.4755,
+      "adj_close": 2231.4755,
+      "volume": 4855000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2231.4755,
+      "high": 2246.6878,
+      "low": 2218.0867,
+      "close": 2233.2881,
+      "adj_close": 2233.2881,
+      "volume": 4870000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2233.2881,
+      "high": 2247.4587,
+      "low": 2219.8884,
+      "close": 2234.0544,
+      "adj_close": 2234.0544,
+      "volume": 4885000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2234.0544,
+      "high": 2247.4587,
+      "low": 2220.5018,
+      "close": 2233.9052,
+      "adj_close": 2233.9052,
+      "volume": 4900000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2233.9052,
+      "high": 2247.3086,
+      "low": 2219.63,
+      "close": 2233.0282,
+      "adj_close": 2233.0282,
+      "volume": 4915000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2233.0282,
+      "high": 2246.4264,
+      "low": 2218.2665,
+      "close": 2231.6564,
+      "adj_close": 2231.6564,
+      "volume": 4930000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2231.6564,
+      "high": 2245.0464,
+      "low": 2216.6732,
+      "close": 2230.0536,
+      "adj_close": 2230.0536,
+      "volume": 4945000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2230.0536,
+      "high": 2243.4339,
+      "low": 2215.1268,
+      "close": 2228.4977,
+      "adj_close": 2228.4977,
+      "volume": 4960000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2228.4977,
+      "high": 2241.8687,
+      "low": 2213.9005,
+      "close": 2227.2641,
+      "adj_close": 2227.2641,
+      "volume": 4975000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2227.2641,
+      "high": 2272.5619,
+      "low": 2213.9005,
+      "close": 2259.0079,
+      "adj_close": 2259.0079,
+      "volume": 4990000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2259.0079,
+      "high": 2272.5619,
+      "low": 2213.3877,
+      "close": 2226.7482,
+      "adj_close": 2226.7482,
+      "volume": 5005000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2226.7482,
+      "high": 2241.222,
+      "low": 2213.3877,
+      "close": 2227.8548,
+      "adj_close": 2227.8548,
+      "volume": 5020000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2227.8548,
+      "high": 2243.4177,
+      "low": 2214.4877,
+      "close": 2230.0374,
+      "adj_close": 2230.0374,
+      "volume": 5035000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2230.0374,
+      "high": 2246.7388,
+      "low": 2216.6572,
+      "close": 2233.3387,
+      "adj_close": 2233.3387,
+      "volume": 5050000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2233.3387,
+      "high": 2251.1583,
+      "low": 2219.9387,
+      "close": 2237.7319,
+      "adj_close": 2237.7319,
+      "volume": 5065000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2237.7319,
+      "high": 2256.581,
+      "low": 2224.3055,
+      "close": 2243.1222,
+      "adj_close": 2243.1222,
+      "volume": 5080000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2243.1222,
+      "high": 2262.8492,
+      "low": 2229.6635,
+      "close": 2249.353,
+      "adj_close": 2249.353,
+      "volume": 5095000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2249.353,
+      "high": 2269.7526,
+      "low": 2235.8569,
+      "close": 2256.2153,
+      "adj_close": 2256.2153,
+      "volume": 5110000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2256.2153,
+      "high": 2277.0417,
+      "low": 2242.6781,
+      "close": 2263.461,
+      "adj_close": 2263.461,
+      "volume": 5125000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2263.461,
+      "high": 2284.4427,
+      "low": 2249.8802,
+      "close": 2270.8178,
+      "adj_close": 2270.8178,
+      "volume": 5140000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2270.8178,
+      "high": 2291.6749,
+      "low": 2257.1929,
+      "close": 2278.0069,
+      "adj_close": 2278.0069,
+      "volume": 5155000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2278.0069,
+      "high": 2291.6749,
+      "low": 2244.2132,
+      "close": 2257.7597,
+      "adj_close": 2257.7597,
+      "volume": 5170000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2257.7597,
+      "high": 2304.5799,
+      "low": 2244.2132,
+      "close": 2290.8349,
+      "adj_close": 2290.8349,
+      "volume": 5185000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2290.8349,
+      "high": 2309.8092,
+      "low": 2277.0898,
+      "close": 2296.033,
+      "adj_close": 2296.033,
+      "volume": 5200000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2296.033,
+      "high": 2314.0107,
+      "low": 2282.2568,
+      "close": 2300.2095,
+      "adj_close": 2300.2095,
+      "volume": 5215000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2300.2095,
+      "high": 2317.1026,
+      "low": 2286.4082,
+      "close": 2303.2829,
+      "adj_close": 2303.2829,
+      "volume": 5230000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2303.2829,
+      "high": 2319.0723,
+      "low": 2289.4632,
+      "close": 2305.2408,
+      "adj_close": 2305.2408,
+      "volume": 5245000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2305.2408,
+      "high": 2319.9766,
+      "low": 2291.4094,
+      "close": 2306.1398,
+      "adj_close": 2306.1398,
+      "volume": 5260000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2306.1398,
+      "high": 2319.9766,
+      "low": 2292.2658,
+      "close": 2306.1024,
+      "adj_close": 2306.1024,
+      "volume": 5275000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2306.1024,
+      "high": 2319.9391,
+      "low": 2291.4776,
+      "close": 2305.3095,
+      "adj_close": 2305.3095,
+      "volume": 5290000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2305.3095,
+      "high": 2319.1414,
+      "low": 2290.1648,
+      "close": 2303.9887,
+      "adj_close": 2303.9887,
+      "volume": 5305000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2303.9887,
+      "high": 2317.8127,
+      "low": 2288.5863,
+      "close": 2302.4007,
+      "adj_close": 2302.4007,
+      "volume": 5320000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "symbol": "GC=F",
+      "open": 2302.4007,
+      "high": 2316.2151,
+      "low": 2287.0176,
+      "close": 2300.8225,
+      "adj_close": 2300.8225,
+      "volume": 5335000,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    }
+  ],
+  "macro": [
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.25,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.98,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.0,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.4,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2502,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9757,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3053,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.4967,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.3625,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2504,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9708,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3105,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.9735,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.3202,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2503,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9653,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3156,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.4116,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.273,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.25,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9592,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3204,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.7934,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.2211,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2493,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9527,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3248,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.1037,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.1648,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2481,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9456,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3288,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.3301,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.1044,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2464,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9382,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3324,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4636,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 122.04,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2441,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9304,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3354,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4989,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.9721,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2411,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9224,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3379,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4346,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.9011,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2374,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.9143,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3399,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.2732,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.8275,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.233,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.906,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3413,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.0212,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.7516,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2279,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8977,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3422,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.6887,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.6741,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2219,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8895,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3426,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.2888,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.5954,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2152,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8815,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3425,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.8375,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.5161,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.2077,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8738,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.342,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.3528,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.4367,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1995,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8663,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3411,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.8541,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-18T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.3578,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1905,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8593,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3401,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.3611,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-19T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.2799,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1809,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8527,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3388,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 19.8937,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-20T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.2035,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1707,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8467,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3375,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.4704,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-21T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.1292,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1599,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8412,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3362,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.108,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-22T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 121.0575,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1487,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8363,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.335,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.8211,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-23T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.9887,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1371,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.832,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.334,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.621,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-24T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.9233,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1252,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8283,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3332,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5158,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-25T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.8617,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1131,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8252,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3329,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5096,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-26T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.8043,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.1008,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8227,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3329,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.6027,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-27T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.7512,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0886,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8208,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3334,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.7914,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-28T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.7027,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0764,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8194,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3344,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.0681,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-29T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.659,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0645,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8184,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.336,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.4218,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-30T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.6202,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0528,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8178,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3381,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.8385,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-01-31T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5863,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0414,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8176,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3408,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.3015,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-01T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5573,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0305,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8176,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.344,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.7923,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-02T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5332,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0202,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8178,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3477,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.2914,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-03T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5138,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0104,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8181,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3519,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.7789,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-04T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4989,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 4.0013,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8183,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3564,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.2353,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-05T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4883,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9928,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8185,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3613,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.6425,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-06T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4816,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9851,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8185,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3664,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.9842,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-07T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4785,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9782,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8183,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3717,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.2468,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-08T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4787,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.972,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8177,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.377,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4198,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-09T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4817,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9667,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8167,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3823,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4964,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-10T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.487,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9621,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8153,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3875,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4734,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-11T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4941,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9582,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8133,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3925,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.3518,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-12T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5025,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9551,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8108,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.3971,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.1365,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-13T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5117,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9526,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.8077,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4015,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.836,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-14T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5211,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9507,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.804,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4053,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.4623,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-15T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5302,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9494,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7997,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4088,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.0303,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-16T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5385,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9486,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7948,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4117,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.5572,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-17T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5453,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9482,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7893,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.414,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.0619,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-18T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5502,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.948,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7832,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4158,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.5642,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-19T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5527,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9481,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7766,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.417,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.0838,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-20T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5524,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9483,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7696,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4177,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.6399,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-21T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5487,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9486,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7621,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.418,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.2503,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-22T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5414,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9488,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7544,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4178,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.9304,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-23T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.53,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9488,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7464,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4172,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.6931,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-24T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.5143,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9485,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7382,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4162,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5477,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-25T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4941,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9479,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7299,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4151,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-26T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4691,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9468,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7216,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4138,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5521,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-27T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4393,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9453,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7135,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4125,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.7017,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-02-28T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.4045,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9432,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.7054,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4112,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.9429,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-01T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.3648,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9404,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6977,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4101,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.2662,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-02T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.3203,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9369,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6903,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4091,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.6586,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-03T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.2709,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9327,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6833,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4085,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.1044,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-04T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.2171,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9277,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6767,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4082,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.586,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-05T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.1588,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.922,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6707,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4084,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.0841,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-06T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.0966,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9155,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6652,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4091,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.5788,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-07T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 120.0306,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9082,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6603,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4103,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.0504,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-08T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.9612,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.9001,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.656,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.412,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 22.4802,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-09T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.889,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8914,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6523,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4143,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.8509,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-10T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.8143,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8819,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6492,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4171,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.1479,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-11T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.7376,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8719,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6468,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4205,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.3592,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-12T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.6595,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8612,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6448,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4243,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4765,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-13T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.5805,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8501,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6434,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4286,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4951,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-14T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.501,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8386,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6424,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4333,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.4141,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-15T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.4218,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8268,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6419,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4382,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 17.237,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-16T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.3433,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8147,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6417,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4434,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.9706,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-17T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.266,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.8025,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6417,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4487,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.6257,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-18T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.1905,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7902,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6419,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.454,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 16.216,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-19T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.1173,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7781,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6421,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4593,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.7578,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-20T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 119.0468,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.766,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6424,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4644,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 15.2694,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-21T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.9795,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7542,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6426,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4693,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.7702,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-22T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.9158,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7428,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6426,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4739,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 14.2802,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-23T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.8561,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7318,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6423,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4781,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.8189,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-24T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.8005,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7213,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6418,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4818,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.4047,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-25T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.7495,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.7113,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6408,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4851,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 13.0541,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-26T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.7032,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.702,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6393,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4878,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.7811,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-27T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.6617,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.6934,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6373,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.49,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5965,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-28T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.6251,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.6855,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6348,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4916,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5077,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-29T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.5934,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.6784,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6317,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4927,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.5184,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-30T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.5666,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.672,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.628,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4933,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.6279,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-03-31T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.5447,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "series_id": "DGS10",
+      "value": 3.6664,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "series_id": "DFII10",
+      "value": 1.6237,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "series_id": "T10YIE",
+      "value": 2.4933,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "series_id": "VIXCLS",
+      "value": 12.832,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    },
+    {
+      "timestamp": "2025-04-01T00:00:00+00:00",
+      "series_id": "DTWEXBGS",
+      "value": 118.5273,
+      "source": "local_fallback",
+      "source_timezone": "UTC"
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "fallback_5",
+      "published_at": "2025-01-07T14:00:00+00:00",
+      "title": "Fed officials signal patience as real yields ease, lifting gold demand",
+      "url": "https://example.local/metals/fed-officials-signal-patience-as-real-yields-ease-lifting-gold-demand",
+      "source": "local_fallback",
+      "summary": "Falling Treasury real yields and a softer dollar supported bullion and GLD inflows.",
+      "body": "bullion fed real yield dollar gld inflows rate cut",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_11",
+      "published_at": "2025-01-13T14:00:00+00:00",
+      "title": "Dollar rebound pressures gold before inflation report",
+      "url": "https://example.local/metals/dollar-rebound-pressures-gold-before-inflation-report",
+      "source": "local_fallback",
+      "summary": "A stronger dollar and rising 10-year yields weighed on gold.",
+      "body": "stronger dollar rising yields inflation gold hawkish",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_18",
+      "published_at": "2025-01-20T14:00:00+00:00",
+      "title": "Geopolitical risk drives safe-haven gold rally",
+      "url": "https://example.local/metals/geopolitical-risk-drives-safe-haven-gold-rally",
+      "source": "local_fallback",
+      "summary": "Conflict headlines triggered risk-off flows into bullion and gold ETFs.",
+      "body": "war geopolitical safe haven risk-off gld inflows volatility",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_31",
+      "published_at": "2025-02-02T14:00:00+00:00",
+      "title": "Gold ETF outflows resume as yields rise",
+      "url": "https://example.local/metals/gold-etf-outflows-resume-as-yields-rise",
+      "source": "local_fallback",
+      "summary": "GLD holdings fell while investors priced a more hawkish Federal Reserve path.",
+      "body": "gld etf outflows rising yields fed hawkish",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_42",
+      "published_at": "2025-02-13T14:00:00+00:00",
+      "title": "Cooling CPI strengthens rate-cut bets and boosts bullion",
+      "url": "https://example.local/metals/cooling-cpi-strengthens-rate-cut-bets-and-boosts-bullion",
+      "source": "local_fallback",
+      "summary": "Inflation cooled and breakevens stayed firm, improving the gold setup.",
+      "body": "inflation cpi rate cut breakeven gold rally",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_53",
+      "published_at": "2025-02-24T14:00:00+00:00",
+      "title": "Technical breakout in GLD attracts momentum buyers",
+      "url": "https://example.local/metals/technical-breakout-in-gld-attracts-momentum-buyers",
+      "source": "local_fallback",
+      "summary": "Gold broke above resistance with stronger liquidity and positioning.",
+      "body": "gld breakout momentum technical liquidity",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_70",
+      "published_at": "2025-03-13T14:00:00+00:00",
+      "title": "Firm payrolls revive higher-for-longer rate concerns",
+      "url": "https://example.local/metals/firm-payrolls-revive-higher-for-longer-rate-concerns",
+      "source": "local_fallback",
+      "summary": "A strong labor report lifted yields and the dollar, pressuring gold.",
+      "body": "payrolls rising yields stronger dollar gold rate hike",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    },
+    {
+      "article_id": "fallback_82",
+      "published_at": "2025-03-25T14:00:00+00:00",
+      "title": "Central bank buying keeps gold bid despite equity rally",
+      "url": "https://example.local/metals/central-bank-buying-keeps-gold-bid-despite-equity-rally",
+      "source": "local_fallback",
+      "summary": "Central bank reserve demand offset better risk sentiment and supported bullion.",
+      "body": "central bank gold demand risk sentiment equities",
+      "source_timezone": "UTC",
+      "provider_metadata": {
+        "fallback": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "timestamp": "2025-01-14T13:30:00+00:00",
+      "event": "US CPI",
+      "importance": "high"
+    },
+    {
+      "timestamp": "2025-01-29T19:00:00+00:00",
+      "event": "FOMC decision",
+      "importance": "high"
+    },
+    {
+      "timestamp": "2025-02-19T13:30:00+00:00",
+      "event": "US payrolls",
+      "importance": "high"
+    },
+    {
+      "timestamp": "2025-03-18T13:30:00+00:00",
+      "event": "US CPI",
+      "importance": "high"
+    }
+  ]
+}
